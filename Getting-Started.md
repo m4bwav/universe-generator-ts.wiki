@@ -4,7 +4,7 @@
 npm install universe-generator
 ```
 
-Deno and JSR, once 1.0.0 is published there: `deno add jsr:@m4bwav/universe-generator`. pnpm, yarn and Bun install it from npm like any package. The repository's CI runs the packed tarball under Bun and Deno; this wiki's runs used Node only, so those two are not tested here.
+Deno and JSR: `deno add jsr:@m4bwav/universe-generator`. pnpm, yarn and Bun install it from npm like any package. The repository's CI runs the packed tarball under Bun and Deno; this wiki's runs used Node only, so those two are not tested here.
 
 ## Each level
 
@@ -99,6 +99,6 @@ v1-my-seed/system TOI-1313 M
 
 ## In the browser
 
-The ES module build is one file with no imports, so a page can load it directly. The [demo](https://m4bwav.github.io/universe-generator-ts/) does exactly that with a copy named `universe-generator.mjs`. A CDN that serves npm packages will work once 1.0.0 is published; not tested here.
+The ES module build is one file with no imports, so a page can load it directly. The [demo](https://m4bwav.github.io/universe-generator-ts/) does exactly that with a copy named `universe-generator.mjs`. A CDN that serves npm packages should serve the same file; not tested here.
 
 Next: [API reference](API-Reference), or [Recipes](Recipes) for whole tasks.

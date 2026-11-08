@@ -2,7 +2,7 @@
 
 | Version | Date | Notes |
 |---|---|---|
-| 1.0.0 | not yet published | The whole public API of the C# UniverseGenerator 1.0.0, bit-exact with its 18 golden files. |
+| 1.0.0 | 2026-11-08 | The whole public API of the C# UniverseGenerator 1.0.0, bit-exact with its 18 golden files. |
 
 1.0.0 will be published to npm as `universe-generator` and to JSR as `@m4bwav/universe-generator` by the repository's release workflow, from GitHub Actions with no stored token (npm trusted publishing and JSR's OIDC publishing). This page gets the date and how to verify the package once it ships.
 

@@ -8,9 +8,9 @@ Yes, for the same seed, options, tables and hooks. The tests compare both builds
 
 Yes: send the seed and the options code, or a link from `linkTo`, and each side regenerates the same objects. See [Recipes](Recipes#save-and-restore-a-run).
 
-## Can I install it yet?
+## Where do I install it from?
 
-Not from a registry: 1.0.0 is waiting for its first publish to npm and JSR. Until then, clone the repository and run `npm pack`, or try the [demo](https://m4bwav.github.io/universe-generator-ts/).
+npm (`npm install universe-generator`) or JSR (`deno add jsr:@m4bwav/universe-generator`), both at 1.0.0 since 2026-11-08. To try it without installing, use the [demo](https://m4bwav.github.io/universe-generator-ts/).
 
 ## Are 42, 42n and "42" the same seed?
 
