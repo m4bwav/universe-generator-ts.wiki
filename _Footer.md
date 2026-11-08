@@ -1,0 +1,1 @@
+This wiki describes universe-generator 1.0.0, not yet published (the examples ran against the master tarball), and was last updated on 2026-11-08. The library is MIT licensed. Report problems in the [issues](https://github.com/m4bwav/universe-generator-ts/issues). On npm, from 1.0.0: [universe-generator](https://www.npmjs.com/package/universe-generator).
