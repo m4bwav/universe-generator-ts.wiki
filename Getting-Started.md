@@ -61,7 +61,7 @@ LHS 1122 -150.775 466.72 6
 
 ## TypeScript
 
-The types ship in the package. The generators take a `Partial<GeneratorOptions>`, so any field you leave out takes the default; `checkOptions` is the exception and wants a whole one, which spreading a preset gives you.
+The types ship in the package. The generators take a `Partial<GeneratorOptions>`, so any field you leave out takes the default; so does `checkOptions` since 1.1.0.
 
 ```ts
 import {generateGalaxy, Preset, type GeneratorOptions, type StarSystem} from 'universe-generator';

@@ -45,7 +45,7 @@ arms 5: RangeError: Arms must be 2 to 4; you asked for 5.
 dangerShift 6: RangeError: DangerShift must be -5 to 5; you asked for 6.
 a 201-character seed: RangeError: A seed must be at most 200 characters; yours has 201.
 an empty seed: no error
-no seed: TypeError: Cannot convert undefined to a BigInt
+no seed: TypeError: A seed is required (a string, number or bigint); got undefined.
 system(60) of 60: RangeError: This galaxy has 60 systems, numbered 0 to 59; you asked for 60.
 an unknown level: RangeError: Below v1-my-seed/galaxy comes a system; the address has "nebula".
 system 60 of 60: RangeError: v1-my-seed/galaxy has 60 systems (numbered 0 to 59); the address asks for system 60. Were the same options passed as when it was generated?
@@ -99,7 +99,7 @@ ShapeTooSmall: A spiral galaxy of 12 systems: arms read on a map only from 80 sy
 GuaranteeUnmet: Require GardenWorld is not met: no system has a temperate rocky planet to hold it.
 ```
 
-`checkOptions` takes whole options, unlike the generators: `checkOptions({shape: 'Ring', arms: 3})` throws `RangeError: Weirdness must be 0 to 100; you asked for undefined.` Spread a preset first, as above.
+Since 1.1.0, `checkOptions` takes partial options like the generators: `checkOptions({shape: 'Ring', arms: 3})` returns one `ArmsIgnored` warning. In 1.0.0 it wanted whole options and threw `RangeError: Weirdness must be 0 to 100; you asked for undefined.`
 
 The warning codes are `SystemsTrimmed`, `ArmsIgnored`, `ShapeTooSmall`, `NameNumbered` and `GuaranteeUnmet`.
 

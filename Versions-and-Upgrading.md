@@ -2,9 +2,10 @@
 
 | Version | Date | Notes |
 |---|---|---|
+| 1.1.0 | 2026-11-08 | `checkOptions` takes partial options; a missing seed throws `TypeError: A seed is required (a string, number or bigint)`. No output changes. |
 | 1.0.0 | 2026-11-08 | The whole public API of the C# UniverseGenerator 1.0.0, bit-exact with its 18 golden files. |
 
-1.0.0 will be published to npm as `universe-generator` and to JSR as `@m4bwav/universe-generator` by the repository's release workflow, from GitHub Actions with no stored token (npm trusted publishing and JSR's OIDC publishing). This page gets the date and how to verify the package once it ships.
+Releases are published to npm as `universe-generator` and to JSR as `@m4bwav/universe-generator` by the repository's release workflow, from GitHub Actions with no stored token (npm trusted publishing and JSR's OIDC publishing), and checked after release by `verify-published.yml`.
 
 Generator version 1 (`v1-` addresses) is the C# package's version 1, so every seed and address from UniverseGenerator 1.x means the same thing here.
 

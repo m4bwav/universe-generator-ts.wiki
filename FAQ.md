@@ -10,7 +10,7 @@ Yes: send the seed and the options code, or a link from `linkTo`, and each side 
 
 ## Where do I install it from?
 
-npm (`npm install universe-generator`) or JSR (`deno add jsr:@m4bwav/universe-generator`), both at 1.0.0 since 2026-11-08. To try it without installing, use the [demo](https://m4bwav.github.io/universe-generator-ts/).
+npm (`npm install universe-generator`) or JSR (`deno add jsr:@m4bwav/universe-generator`), both at 1.1.0 (first released 2026-11-08). To try it without installing, use the [demo](https://m4bwav.github.io/universe-generator-ts/).
 
 ## Are 42, 42n and "42" the same seed?
 

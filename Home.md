@@ -24,7 +24,7 @@ HD 28101: K star, 6 planets, danger 6
 
 These are the lines the C# wiki prints for the same seed. The package has no dependencies, ships ES module and CommonJS builds with types, and needs Node 20 or later; Bun, Deno and browsers also run it.
 
-Every example in this wiki was run against `universe-generator@1.0.0` installed from npm, on Node 24 and Node 20.
+Every example in this wiki was run against `universe-generator@1.0.0` (the 1.1.0 changes were checked against 1.1.0) installed from npm, on Node 24 and Node 20.
 
 ## Pages
 
